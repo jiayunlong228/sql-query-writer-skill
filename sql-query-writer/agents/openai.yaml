@@ -1,0 +1,4 @@
+interface:
+  display_name: "SQL Query Writer"
+  short_description: "Write concise, efficient analytical SQL"
+  default_prompt: "Use $sql-query-writer to write or improve an analytical SQL query."
